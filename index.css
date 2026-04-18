@@ -1,0 +1,54 @@
+.g{
+    color: black;
+text-align: center;
+line-height: 1.8;
+color:red;;
+direction: ltr;
+
+}
+
+p {
+ font-family: cairo, "Times New Roman", sans-serif;
+ text-align: center;
+ direction: rtl;
+ text-align: right;
+}
+h1{
+    text-align: center;
+} 
+strong{
+    color:blue;
+}
+.hamza{ font-size:larger ;
+    text-align: center;
+    font-weight: bold;font-weight: 300;
+    font-style: italic;
+    word-spacing: 4px;
+
+}
+#mezo{
+    text-align: center;
+    letter-spacing: 1px;
+    white-space:nowrap;
+    font-size: 30px;
+    color: red;
+
+}
+h2{
+    text-transform:capitalize;
+    text-align: center;
+}
+.hamzawi  { 
+    text-align: center;
+}
+a{
+    text-align: center;
+}
+body{
+    border: 5px solid red;
+    height: auto;;
+    width: 500px;
+    text-align: center;
+
+}
+
